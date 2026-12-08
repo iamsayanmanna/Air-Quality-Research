@@ -2,25 +2,25 @@
 
 ### Robustness of Machine Learning Predictions During Extreme Pollution Events in Indian Cities
 
-<p align="center">
-  <strong>Can machine learning models remain reliable when air pollution reaches extreme levels?</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Can machine learning models remain reliable when air pollution reaches extreme levels?\</strong>
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge" alt="Air Quality Research" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge" alt="Study Period" />
-  <img src="https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge" alt="Research Project" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge](https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge)" alt="Air Quality Research" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge)" alt="Machine Learning" />
+&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge)" alt="Deep Learning" />
+&#x20; \<img src="[https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge](https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge)" alt="Study Period" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge](https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge)" alt="Research Project" />
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square\&logo=pandas)" alt="Pandas" />
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn" />
+&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" alt="TensorFlow" />
+&#x20; \<img src="[https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter" />
+\</p>
 
 ---
 
@@ -50,15 +50,15 @@ Rather than evaluating models only through aggregate performance metrics, this s
 
 The research follows a structured, time-aware experimental workflow.
 
-| Stage | Research Activity | Description |
-|---|---|---|
-| 01 | Exploratory Data Analysis | Investigate data quality, distributions, temporal patterns, and variable relationships |
-| 02 | Data Preparation | Define the target, prepare features, handle missing values, encode and scale data |
-| 03 | Temporal Evaluation | Preserve chronological ordering during training and testing |
-| 04 | Model Development | Develop Machine Learning and Deep Learning models |
-| 05 | Overall Evaluation | Evaluate predictions on the held-out test data |
-| 06 | Extreme-Event Evaluation | Examine model performance for observations meeting the extreme-pollution threshold |
-| 07 | Comparative Analysis | Compare overall performance, extreme-event errors, and error degradation |
+| Stage | Research Activity         | Description                                                                            |
+| ----- | ------------------------- | -------------------------------------------------------------------------------------- |
+| 01    | Exploratory Data Analysis | Investigate data quality, distributions, temporal patterns, and variable relationships |
+| 02    | Data Preparation          | Define the target, prepare features, handle missing values, encode and scale data      |
+| 03    | Temporal Evaluation       | Preserve chronological ordering during training and testing                            |
+| 04    | Model Development         | Develop Machine Learning and Deep Learning models                                      |
+| 05    | Overall Evaluation        | Evaluate predictions on the held-out test data                                         |
+| 06    | Extreme-Event Evaluation  | Examine model performance for observations meeting the extreme-pollution threshold     |
+| 07    | Comparative Analysis      | Compare overall performance, extreme-event errors, and error degradation               |
 
 The analysis distinguishes between general predictive performance and performance on a specifically defined extreme-pollution subset.
 
@@ -84,12 +84,12 @@ Air-Quality-Research/
 
 The research is organised into four Jupyter notebooks.
 
-| Notebook | Research Stage | Description |
-|---|---|---|
-| [01 — Exploratory Data Analysis](notebooks/01_EDA_Air_Quality.ipynb) | EDA | Data exploration, quality checks, statistical summaries, and visual analysis |
-| [02 — Machine Learning](notebooks/02_Machine_Learning_Air_Quality.ipynb) | ML | Machine Learning experiments, prediction, and model evaluation |
-| [03 — Deep Learning](notebooks/03_Deep_Learning_Air_Quality.ipynb) | DL | MLP, RNN, GRU, and Transformer experiments, robustness analysis, and visualizations |
-| [04 — ML vs DL Comparison](notebooks/04_ML_vs_DL_Comparison.ipynb) | Comparison | Comparative evaluation of Machine Learning and Deep Learning approaches |
+| Notebook                                                                 | Research Stage | Description                                                                         |
+| ------------------------------------------------------------------------ | -------------- | ----------------------------------------------------------------------------------- |
+| [01 — Exploratory Data Analysis](notebooks/01_EDA_Air_Quality.ipynb)     | EDA            | Data exploration, quality checks, statistical summaries, and visual analysis        |
+| [02 — Machine Learning](notebooks/02_Machine_Learning_Air_Quality.ipynb) | ML             | Machine Learning experiments, prediction, and model evaluation                      |
+| [03 — Deep Learning](notebooks/03_Deep_Learning_Air_Quality.ipynb)       | DL             | MLP, RNN, GRU, and Transformer experiments, robustness analysis, and visualizations |
+| [04 — ML vs DL Comparison](notebooks/04_ML_vs_DL_Comparison.ipynb)       | Comparison     | Comparative evaluation of Machine Learning and Deep Learning approaches             |
 
 **Recommended execution order:** 01 → 02 → 03 → 04.
 
@@ -103,11 +103,11 @@ The research uses the publicly available Kaggle dataset:
 
 **Air Quality Dataset — Indian Cities (2022–2025)**
 
-<p align="center">
-  <a href="https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025">
-    <img src="https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Explore Dataset on Kaggle" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025](https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Explore Dataset on Kaggle" />
+&#x20; \</a>
+\</p>
 
 - **Dataset Author:** Bhautik Vekariya
 - **Platform:** Kaggle
@@ -127,14 +127,14 @@ The local research dataset used in the experiments is named:
 
 `INDIA_AQI_COMPLETE_20251126.csv`
 
-| Attribute | Value |
-|---|---|
-| Approximate observations | 842,160 rows |
-| Number of columns | 71 |
-| Geographic coverage | 29 Indian cities |
-| Study period | 2022–2025 |
-| Target variable | `US_AQI` |
-| Local CSV size | Approximately 282.6 MB |
+| Attribute                | Value                  |
+| ------------------------ | ---------------------- |
+| Approximate observations | 842,160 rows           |
+| Number of columns        | 71                     |
+| Geographic coverage      | 29 Indian cities       |
+| Study period             | 2022–2025              |
+| Target variable          | `US_AQI`               |
+| Local CSV size           | Approximately 282.6 MB |
 
 *Dataset statistics refer to the local working dataset used in this research.*
 
@@ -150,10 +150,10 @@ The research treats this variable as a numerical prediction target and evaluates
 
 The study uses the following operational thresholds for its analysis:
 
-| Analytical Category | AQI Condition |
-|---|---|
-| High Pollution | `US_AQI >= 201` |
-| Very High / Extreme Pollution | `US_AQI > 500` |
+| Analytical Category           | AQI Condition   |
+| ----------------------------- | --------------- |
+| High Pollution                | `US_AQI >= 201` |
+| Very High / Extreme Pollution | `US_AQI > 500`  |
 
 These thresholds define the research analysis groups and should not be interpreted as a complete regulatory classification.
 
@@ -182,35 +182,35 @@ dataset/
 
 The Deep Learning experiments use a common training configuration to support a controlled comparison of four neural-network architectures.
 
-| Component | Configuration |
-|---|---|
-| Prediction target | `US_AQI` |
-| Extreme-pollution threshold | `US_AQI >= 201` |
-| Geographic coverage | 29 Indian cities |
-| Study period | 2022–2025 |
-| Training / testing split | Chronological 80% / 20% |
-| Time-series lookback window | 24 time steps |
-| Deep Learning input features | 14 |
-| Parameters per Deep Learning model | 76,601 |
-| Maximum training epochs | 20 |
-| Batch size | 512 |
-| Validation split | 10% of training sequences |
-| Early stopping patience | 5 epochs |
-| Optimizer | Adam |
-| Learning rate | 0.001 |
-| Loss function | Mean Squared Error (MSE) |
-| Random seed | 42 |
+| Component                          | Configuration             |
+| ---------------------------------- | ------------------------- |
+| Prediction target                  | `US_AQI`                  |
+| Extreme-pollution threshold        | `US_AQI >= 201`           |
+| Geographic coverage                | 29 Indian cities          |
+| Study period                       | 2022–2025                 |
+| Training / testing split           | Chronological 80% / 20%   |
+| Time-series lookback window        | 24 time steps             |
+| Deep Learning input features       | 14                        |
+| Parameters per Deep Learning model | 76,601                    |
+| Maximum training epochs            | 20                        |
+| Batch size                         | 512                       |
+| Validation split                   | 10% of training sequences |
+| Early stopping patience            | 5 epochs                  |
+| Optimizer                          | Adam                      |
+| Learning rate                      | 0.001                     |
+| Loss function                      | Mean Squared Error (MSE)  |
+| Random seed                        | 42                        |
 
 ### Deep Learning Architectures
 
 Four neural-network architectures are evaluated:
 
-| Model | Architecture |
-|---|---|
-| MLP | Multi-Layer Perceptron |
-| RNN | Simple Recurrent Neural Network |
-| GRU | Gated Recurrent Unit |
-| Transformer | Attention-based sequence model |
+| Model       | Architecture                    |
+| ----------- | ------------------------------- |
+| MLP         | Multi-Layer Perceptron          |
+| RNN         | Simple Recurrent Neural Network |
+| GRU         | Gated Recurrent Unit            |
+| Transformer | Attention-based sequence model  |
 
 All four architectures are configured with the same total parameter count of **76,601 parameters**.
 
@@ -220,11 +220,11 @@ Equal parameter counts provide a controlled comparison of model size. However, t
 
 The research evaluates regression performance using the following metrics:
 
-| Metric | Full Name | Purpose |
-|---|---|---|
-| MAE | Mean Absolute Error | Measures average absolute prediction error |
-| RMSE | Root Mean Squared Error | Penalises larger prediction errors more strongly |
-| R² | Coefficient of Determination | Measures predictive performance relative to a mean-based baseline |
+| Metric | Full Name                    | Purpose                                                           |
+| ------ | ---------------------------- | ----------------------------------------------------------------- |
+| MAE    | Mean Absolute Error          | Measures average absolute prediction error                        |
+| RMSE   | Root Mean Squared Error      | Penalises larger prediction errors more strongly                  |
+| R²     | Coefficient of Determination | Measures predictive performance relative to a mean-based baseline |
 
 Metrics are examined separately for:
 
@@ -268,16 +268,16 @@ By examining both, the project aims to provide a more meaningful assessment of p
 
 ## 🛠️ Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming Language | Python |
-| Data Manipulation | Pandas, NumPy |
-| Data Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn |
-| Deep Learning | TensorFlow / Keras |
-| Development Environment | Jupyter Notebook |
-| Version Control | Git, GitHub |
-| Dataset Hosting | Kaggle |
+| Category                | Technologies        |
+| ----------------------- | ------------------- |
+| Programming Language    | Python              |
+| Data Manipulation       | Pandas, NumPy       |
+| Data Visualization      | Matplotlib, Seaborn |
+| Machine Learning        | Scikit-learn        |
+| Deep Learning           | TensorFlow / Keras  |
+| Development Environment | Jupyter Notebook    |
+| Version Control         | Git, GitHub         |
+| Dataset Hosting         | Kaggle              |
 
 ## 🚀 Getting Started
 
@@ -285,11 +285,106 @@ By examining both, the project aims to provide a more meaningful assessment of p
 
 - Python 3.x
 - Jupyter Notebook
+- Access to the original Kaggle dataset
+- A compatible environment for the required data-science libraries
 
-## Reproducibility
+### 1. Clone the Repository
 
-The notebooks contain the analysis and model development workflow. The original dataset is not publicly included, so execution requires access to the corresponding local dataset and the dependencies used in the notebooks.
+```bash
+git clone https://github.com/iamsayanmanna/Air-Quality-Research.git
+```
 
-## License
+```bash
+cd Air-Quality-Research
+```
 
-See the [LICENSE](LICENSE) file for details.
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```cmd
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
+```
+
+```bash
+python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter tensorflow
+```
+
+### 4. Download the Dataset
+
+Download the original dataset from:
+
+[Air Quality Dataset — Indian Cities (2022–2025)](https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025)
+
+Place the CSV file in the expected local dataset directory and update the notebook path if necessary.
+
+### 5. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open the `notebooks/` directory and execute the notebooks in the recommended order.
+
+> **Reproducibility note:** Package versions, dataset paths, and notebook execution settings can affect experimental results. The repository does not currently provide a pinned environment specification. Configure a compatible environment before reproducing the experiments.
+
+## ⚠️ Limitations & Responsible Interpretation
+
+- Experimental findings depend on dataset quality, preprocessing, feature selection, and model configuration.
+- A chronological holdout does not automatically establish generalisation to entirely unseen cities or future pollution regimes.
+- Extreme-pollution observations represent a smaller subset of the test data, so their metrics should be interpreted with sample size in mind.
+- Equal parameter counts do not guarantee equal computational cost or equivalent model capacity.
+- Overall and extreme-subset metrics describe different evaluation distributions and should be compared carefully.
+- Predictive performance alone does not establish causal relationships between pollutants, weather conditions, and air quality.
+- These experiments are research analyses, not a substitute for official air-quality monitoring or public-health guidance.
+
+## 🔭 Future Research Directions
+
+Potential extensions of this research include:
+
+- City-wise and seasonal model robustness evaluation.
+- Analysis of individual extreme pollution episodes.
+- Investigation of prediction uncertainty and calibration.
+- Alternative temporal validation strategies.
+- Generalisation testing across unseen cities.
+- Additional model baselines and systematic hyperparameter optimisation.
+- Versioned experiment configurations and fully reproducible dependency management.
+
+## 👨‍💻 Author
+
+**Sayan Manna**
+
+BCA Student | Data Analytics | Machine Learning | Deep Learning | Web Development
+
+\<p>   \<a href="[https://github.com/iamsayanmanna](https://github.com/iamsayanmanna)">     \<img src="[https://img.shields.io/badge/GitHub-@iamsayanmanna-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-@iamsayanmanna-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   \</a>   \<a href="[https://www.linkedin.com/in/iamsayanmanna/](https://www.linkedin.com/in/iamsayanmanna/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />   \</a> \</p>
+
+**Research Repository:**
+[https://github.com/iamsayanmanna/Air-Quality-Research](https://github.com/iamsayanmanna/Air-Quality-Research)
+
+## 📚 Dataset Attribution
+
+The dataset used in this research is credited to its original publisher:
+
+**Bhautik Vekariya** — *Air Quality Dataset: Indian Cities (2022–2025)*
+
+[Kaggle Dataset Page](https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025)
+
+Please refer to the original Kaggle page for dataset documentation, attribution, and licensing information.
+
+The research implementation, analytical workflow, and model experiments presented in this repository are maintained separately from the original dataset.
+
+---
+
+\<p align="center">   \<strong>Understanding when predictive models fail is as important as understanding when they succeed.\</strong> \</p>
+
+\<p align="center">   \<sub>Research • Experimentation • Robustness • Environmental Data Science\</sub> \</p>
