@@ -2,25 +2,25 @@
 
 ### Robustness of Machine Learning Predictions During Extreme Pollution Events in Indian Cities
 
-\<p align="center">
-&#x20; \<strong>Can machine learning models remain reliable when air pollution reaches extreme levels?\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>Can machine learning models remain reliable when air pollution reaches extreme levels?</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge](https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge)" alt="Air Quality Research" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge)" alt="Machine Learning" />
-&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge)" alt="Deep Learning" />
-&#x20; \<img src="[https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge](https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge)" alt="Study Period" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge](https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge)" alt="Research Project" />
-\</p>
+<p align="center">
+&#x20; <img src="https://img.shields.io/badge/Research-Air%20Quality-0D9488?style=for-the-badge" alt="Air Quality Research" />
+&#x20; <img src="https://img.shields.io/badge/Machine%20Learning-Model%20Evaluation-2563EB?style=for-the-badge" alt="Machine Learning" />
+&#x20; <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-7C3AED?style=for-the-badge" alt="Deep Learning" />
+&#x20; <img src="https://img.shields.io/badge/Study%20Period-2022--2025-0891B2?style=for-the-badge" alt="Study Period" />
+&#x20; <img src="https://img.shields.io/badge/Status-Research%20Project-F59E0B?style=for-the-badge" alt="Research Project" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square\&logo=pandas)" alt="Pandas" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn" />
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" alt="TensorFlow" />
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter" />
-\</p>
+<p align="center">
+&#x20; <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+&#x20; <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas" alt="Pandas" />
+&#x20; <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+&#x20; <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+&#x20; <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
 ---
 
@@ -103,11 +103,11 @@ The research uses the publicly available Kaggle dataset:
 
 **Air Quality Dataset — Indian Cities (2022–2025)**
 
-\<p align="center">
-&#x20; \<a href="[https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025](https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Explore Dataset on Kaggle" />
-&#x20; \</a>
-\</p>
+<p align="center">
+&#x20; <a href="https://www.kaggle.com/datasets/bhautikvekariya21/air-quality-dataset-indian-cities-2022-2025">
+&#x20;   <img src="https://img.shields.io/badge/Explore%20Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Explore Dataset on Kaggle" />
+&#x20; </a>
+</p>
 
 - **Dataset Author:** Bhautik Vekariya
 - **Platform:** Kaggle
@@ -366,7 +366,7 @@ Potential extensions of this research include:
 
 BCA Student | Data Analytics | Machine Learning | Deep Learning | Web Development
 
-\<p>   \<a href="[https://github.com/iamsayanmanna](https://github.com/iamsayanmanna)">     \<img src="[https://img.shields.io/badge/GitHub-@iamsayanmanna-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-@iamsayanmanna-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   \</a>   \<a href="[https://www.linkedin.com/in/iamsayanmanna/](https://www.linkedin.com/in/iamsayanmanna/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />   \</a> \</p>
+<p>   <a href="https://github.com/iamsayanmanna">     <img src="https://img.shields.io/badge/GitHub-@iamsayanmanna-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />   </a>   <a href="https://www.linkedin.com/in/iamsayanmanna/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />   </a> </p>
 
 **Research Repository:**
 [https://github.com/iamsayanmanna/Air-Quality-Research](https://github.com/iamsayanmanna/Air-Quality-Research)
@@ -385,6 +385,6 @@ The research implementation, analytical workflow, and model experiments presente
 
 ---
 
-\<p align="center">   \<strong>Understanding when predictive models fail is as important as understanding when they succeed.\</strong> \</p>
+<p align="center">   <strong>Understanding when predictive models fail is as important as understanding when they succeed.</strong> </p>
 
-\<p align="center">   \<sub>Research • Experimentation • Robustness • Environmental Data Science\</sub> \</p>
+<p align="center">   <sub>Research • Experimentation • Robustness • Environmental Data Science</sub> </p>
